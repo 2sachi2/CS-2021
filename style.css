@@ -1,0 +1,131 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+/* Body */
+
+body{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+/* Main Container */
+
+.container{
+
+    width:900px;
+    max-width:90%;
+
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+/* Login Boxes */
+
+.login-box{
+
+    background:white;
+    width:400px;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+/* Headings */
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#1e3c72;
+}
+
+/* Labels */
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+/* Inputs */
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+}
+input:focus{
+    border-color:#1e3c72;
+}
+/* Button */
+button{
+    width:100%;
+    margin-top:25px;
+    padding:12px;
+    background:#1e3c72;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#16325c;
+}
+
+/* Register */
+
+.register{
+    text-align:center;
+    margin-top:18px;
+}
+
+.register a{
+    color:#1e3c72;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.register a:hover{
+    text-decoration:underline;
+}
+.register{
+    text-align: center;
+    margin-top: 18px;
+}
+
+.register a{
+    color: #1e3c72;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register a:hover{
+    text-decoration: underline;
+}
+
+/* Responsive */
+
+@media(max-width:850px){
+
+    .container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .login-box{
+        width:100%;
+    }
+}
